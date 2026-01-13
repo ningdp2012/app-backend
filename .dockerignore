@@ -1,0 +1,55 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+venv/
+env/
+ENV/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+
+# Documentation
+*.md
+DOCKER.md
+README.md
+QUICK_START.md
+ARCHITECTURE.md
+REBUILD_SUMMARY.md
+
+# Scripts
+setup.sh
+run.sh
+test_api.sh
+docker-start.sh
+docker-stop.sh
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
